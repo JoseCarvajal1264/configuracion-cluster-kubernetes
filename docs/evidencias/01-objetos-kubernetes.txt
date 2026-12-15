@@ -1,0 +1,13 @@
+﻿NAME                      READY   UP-TO-DATE   AVAILABLE   AGE     CONTAINERS   IMAGES                   SELECTOR
+deployment.apps/grafana   3/3     3            3           4m27s   grafana      grafana/grafana:11.5.2   app=grafana
+
+NAME                           READY   STATUS    RESTARTS   AGE     IP          NODE             NOMINATED NODE   READINESS GATES
+pod/grafana-784955c7f5-7thcr   1/1     Running   0          4m27s   10.1.0.88   docker-desktop   <none>           <none>
+pod/grafana-784955c7f5-t7kn2   1/1     Running   0          4m27s   10.1.0.87   docker-desktop   <none>           <none>
+pod/grafana-784955c7f5-tlbkx   1/1     Running   0          77s     10.1.0.90   docker-desktop   <none>           <none>
+
+NAME                                 DESIRED   CURRENT   READY   AGE     CONTAINERS   IMAGES                   SELECTOR
+replicaset.apps/grafana-784955c7f5   3         3         3       4m27s   grafana      grafana/grafana:11.5.2   app=grafana,pod-template-hash=784955c7f5
+
+NAME              TYPE       CLUSTER-IP       EXTERNAL-IP   PORT(S)          AGE     SELECTOR
+service/grafana   NodePort   10.106.224.232   <none>        3000:30030/TCP   4m27s   app=grafana
